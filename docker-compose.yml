@@ -1,0 +1,13 @@
+services:
+  matrix-widget-security:
+    build: .
+    container_name: matrix-widget-security
+    restart: always
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/data
+    environment:
+      - DEBUG=${DEBUG}
+    env_file:
+      - .env
