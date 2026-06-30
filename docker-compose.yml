@@ -1,7 +1,7 @@
 services:
-  matrix-widget-security:
+  text-security:
     build: .
-    container_name: matrix-widget-security
+    container_name: text-security
     restart: always
     ports:
       - "8080:8080"
